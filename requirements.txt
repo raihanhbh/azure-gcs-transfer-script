@@ -1,0 +1,4 @@
+azure-storage-blob==12.30.0
+google-cloud-storage==3.12.0
+PyYAML==6.0.3
+tqdm==4.68.3

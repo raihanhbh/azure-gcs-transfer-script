@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Python virtual environment
+.venv/
+
+# Cursor IDE
+.cursor/
+
+# Local scripts
+commands.sh
+config.yaml
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Transfer runtime state and timing logs
+.checkpoints/
+
+# GCP service account keys
+secrets/
+
+# macOS
+.DS_Store

@@ -1,0 +1,16 @@
+azure:
+  account_url: "https://YOUR_STORAGE_ACCOUNT.blob.core.windows.net"
+  container_name: "YOUR_CONTAINER"
+  sas_token: "YOUR_SAS_TOKEN"
+
+gcp:
+  bucket_name: "your-gcs-bucket"
+  destination_prefix: "vhd-test/"
+
+transfer:
+  chunk_size_mb: 256
+  max_workers: 8
+  max_retries: 5
+  checkpoint_dir: ".checkpoints"
+  files:
+    - "example-file.vhd"

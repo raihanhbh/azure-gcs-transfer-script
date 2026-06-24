@@ -1,0 +1,11 @@
+services:
+  transfer:
+    build: .
+    environment:
+      GOOGLE_APPLICATION_CREDENTIALS: /secrets/gcp-credentials.json
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro
+      - ./.checkpoints:/app/.checkpoints
+      # Mounts gcloud ADC from `gcloud auth application-default login`.
+      # Override with GCP_ADC_FILE if using a service account JSON key instead.
+      - ${GCP_ADC_FILE:-${HOME}/.config/gcloud/application_default_credentials.json}:/secrets/gcp-credentials.json:ro
